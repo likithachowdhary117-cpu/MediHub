@@ -1,0 +1,14 @@
+server:
+  port: 8084
+
+spring:
+  application:
+    name: meplus-ocr-service
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+
+services:
+  inventory:
+    url: ${INVENTORY_SERVICE_URL:http://localhost:8082}
